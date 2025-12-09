@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <!-- Main container with blue background -->
+    <div class="min-h-screen bg-blue-700 flex items-center justify-center p-4">
+      <!-- Facebook-style post card -->
+      <div class="bg-white rounded-lg shadow-xl w-full max-w-md overflow-hidden">
+        
+        <!-- Post Header -->
+        <div class="p-4 flex items-start justify-between border-b border-gray-200">
+          <div class="flex items-center space-x-3">
+            <!-- Profile picture -->
+            <div class="w-10 h-10 bg-gray-300 rounded-full flex-shrink-0"></div>
+            <!-- Name and timestamp -->
+            <div class="flex flex-col">
+              <h3 class="font-semibold text-gray-900 text-sm">name</h3>
+              <p class="text-xs text-gray-500">date</p>
+            </div>
+          </div>
+          <!-- Menu button -->
+          <button class="text-gray-500 hover:text-gray-700 text-lg font-bold">⋯</button>
+        </div>
+
+        <!-- Post content -->
+        <div class="px-4 py-3 text-sm text-gray-800 border-b border-gray-100">
+          <p class="font-medium">All good</p>
+
+        </div>
+
+        <!-- Image area -->
+        <div class="bg-blue-500 w-full h-64"></div>
+
+        <!-- Action buttons -->
+        <div class="px-4 py-3 flex justify-around border-b border-gray-200 text-gray-600 text-sm font-medium">
+          <button class="flex items-center space-x-2 hover:bg-gray-100 flex-1 py-2 rounded justify-center transition">
+        
+            <span>Like</span>
+          </button>
+          <button class="flex items-center space-x-2 hover:bg-gray-100 flex-1 py-2 rounded justify-center transition">
+        
+            <span>Comment</span>
+          </button>
+          <button class="flex items-center space-x-2 hover:bg-gray-100 flex-1 py-2 rounded justify-center transition">
+    
+            <span>Share</span>
+          </button>
+        </div>
+
+        <!-- Reactions and count -->
+        <div class="px-4 py-2 flex items-center justify-between border-b border-gray-200 text-gray-600 text-xs">
+          <div class="flex items-center space-x-1">
+            
+            <span class="ml-2">Like 1,033</span>
+          </div>
+        </div>
+
+        <!-- Comment input area -->
+        <div class="p-4 flex items-center space-x-3">
+          <div class="w-8 h-8 bg-gray-300 rounded-full flex-shrink-0"></div>
+          <input 
+            type="text" 
+            placeholder="Write something..." 
+            class="flex-1 bg-gray-100 rounded-full px-4 py-2 text-xs text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-300"
+          />
+    
+        </div>
+
+      </div>
+    </div>
+  </body>
+</html>
